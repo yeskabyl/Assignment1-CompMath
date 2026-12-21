@@ -1,0 +1,26 @@
+problem,method,approximation,iterations,final_step,residual,status
+P1,Bisection,0.999999999418,32,8.149073e-10,5.820766e-10,converged
+P1,False Position,0.999999996067,82,9.831668e-10,3.932667e-09,converged
+P1,Fixed-Point,-1.74197849621e+19,5,1.741978e+19,5.286015e+57,diverged
+P1,Secant,1,7,7.796064e-11,0.000000e+00,converged
+P1,Newton-Raphson,1,6,4.396483e-14,0.000000e+00,converged
+P1,Muller,1,8,1.023457e-15,1.456957e-23,converged
+P1_extra,Muller,1+1j,9,2.303813e-14,8.881784e-16,converged
+P2,Bisection,0.567143290304,30,9.313226e-10,1.663308e-10,converged
+P2,False Position,0.567143290528,10,9.411263e-10,1.845355e-10,converged
+P2,Fixed-Point,0.56714329012,34,8.000742e-10,4.537567e-10,converged
+P2,Secant,0.56714329041,6,7.926992e-14,0.000000e+00,converged
+P2,Newton-Raphson,0.56714329041,4,2.886580e-15,1.110223e-16,converged
+P2,Muller,0.56714329041,4,4.103551e-11,1.110223e-16,converged
+P3,Bisection,1.00000000035,32,5.820766e-10,4.259849e-29,converged
+P3,False Position,0.929107708554,200,1.670073e-04,3.562846e-04,max_iter
+P3,Fixed-Point,-1.01997411677e+18,5,1.019974e+18,1.061127e+54,diverged
+P3,Secant,0.999999997603,69,7.782505e-10,1.376700e-26,converged
+P3,Newton-Raphson,1.00000000157,51,7.841643e-10,3.857546e-27,converged
+P3,Muller,1.00000000004-1.943e-09j,64,9.183323e-10,7.342059e-27,converged
+P4,Bisection,0.999999999651,34,5.820766e-10,3.492460e-10,converged
+P4,False Position,1,7,2.220446e-16,0.000000e+00,converged
+P4,Fixed-Point,1,5,1.009973e-09,0.000000e+00,converged
+P4,Secant,1,12,9.636736e-14,0.000000e+00,converged
+P4,Newton-Raphson,8.59076667195e+20,6,8.590767e+20,1.570796e+00,diverged
+P4,Muller,5.44012298849e+13,12,5.427675e+13,1.570796e+00,diverged
